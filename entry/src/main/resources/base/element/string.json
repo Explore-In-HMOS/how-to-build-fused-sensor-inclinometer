@@ -1,0 +1,33 @@
+{
+  "string": [
+    { "name": "module_desc", "value": "Fused sensor inclinometer for HarmonyOS wearables" },
+    { "name": "EntryAbility_desc", "value": "Real-time inclinometer using accelerometer, gyroscope and barometer fusion" },
+    { "name": "EntryAbility_label", "value": "Inclinometer" },
+    { "name": "tilt_value", "value": "%1$s°" },
+    { "name": "pitch_value", "value": "P %1$s°" },
+    { "name": "roll_value", "value": "R %1$s°" },
+    { "name": "altitude_value", "value": "Alt %1$s m · %2$s m/s" },
+    { "name": "altitude_unavailable", "value": "Barometer unavailable" },
+    { "name": "hz_suffix", "value": "%1$s Hz" },
+    { "name": "power_value", "value": "Battery %1$s · Sensors ~%2$s mA" },
+    { "name": "profile_precision", "value": "Precision" },
+    { "name": "profile_balanced", "value": "Balanced" },
+    { "name": "profile_eco", "value": "Eco" },
+    { "name": "status_measuring", "value": "Measuring" },
+    { "name": "status_low_battery_eco", "value": "Low battery · Eco" },
+    { "name": "status_sensor_unavailable", "value": "Sensor unavailable" },
+    { "name": "status_error", "value": "Measurement error" },
+    { "name": "status_stopped", "value": "Measurement stopped" },
+    { "name": "benchmark_open", "value": "Benchmark" },
+    { "name": "benchmark_hint", "value": "Place the watch on a flat surface and keep it still" },
+    { "name": "benchmark_start", "value": "Start" },
+    { "name": "benchmark_again", "value": "Run again" },
+    { "name": "benchmark_running", "value": "Profile %1$s of %2$s · keep still" },
+    { "name": "benchmark_done", "value": "Completed · results logged as BENCH" },
+    { "name": "benchmark_interrupted", "value": "Interrupted" },
+    { "name": "benchmark_filter_cost", "value": "Filter update %1$s µs" },
+    { "name": "benchmark_rates_row", "value": "Acc %1$s Hz · Gyro %2$s Hz" },
+    { "name": "benchmark_baro_row", "value": "Baro %1$s Hz · Jitter %2$s ms" },
+    { "name": "benchmark_noise_row", "value": "Noise %1$s° · ~%2$s mA" }
+  ]
+}
